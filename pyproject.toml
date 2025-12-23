@@ -1,0 +1,15 @@
+[project]
+name = "rent-app-hw"
+version = "0.1.0"
+description = "Homework task for rent app"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "aiosqlite>=0.22.0",
+    "fastapi>=0.126.0",
+    "greenlet>=3.3.0",
+    "python-dotenv>=1.2.1",
+    "pyyaml>=6.0.3",
+    "sqlalchemy>=2.0.45",
+    "uvicorn[standard]>=0.40.0",
+]
